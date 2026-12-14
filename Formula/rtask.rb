@@ -1,7 +1,6 @@
 class Rtask < Formula
   desc "Fast local terminal task list with Markdown notes (CLI + TUI)"
   homepage "https://github.com/aakara-dev/rtask"
-  version "0.2.0"
 
   on_macos do
     on_arm do
