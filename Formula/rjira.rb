@@ -1,23 +1,23 @@
 class Rjira < Formula
   desc "Keyboard-driven Jira TUI and CLI for Cloud and Data Center"
   homepage "https://github.com/aakara-dev/rjira"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   # Apple Silicon only; no Intel Mac build is released.
   on_macos do
-    url "https://github.com/aakara-dev/rjira/releases/download/v0.2.0/rjira-v0.2.0-aarch64-apple-darwin.tar.gz"
-    sha256 "4a27701c98eccb1bec3d21d31afeb44a38f0d51dc696cea59adc00e9d4dc196b"
+    url "https://github.com/aakara-dev/rjira/releases/download/v0.3.0/rjira-v0.3.0-aarch64-apple-darwin.tar.gz"
+    sha256 "3d4046f50caab4635103759fe6cd69e7c753601b99d44ed8ba8dd81770b111b3"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aakara-dev/rjira/releases/download/v0.2.0/rjira-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "012a5afc56f1e7410a3b4850dcaeb87dc9d39304b4860551481f4b6a58535703"
+      url "https://github.com/aakara-dev/rjira/releases/download/v0.3.0/rjira-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9b9d4d0ce5e6076f87443052c2de5c843d8abd17a76b819b6dbbd479ea5d17c2"
     end
     on_intel do
-      url "https://github.com/aakara-dev/rjira/releases/download/v0.2.0/rjira-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "faa97ad0b82af1960bf9775946205c77694b7c39e2ed2ace51881c9d0bd3547d"
+      url "https://github.com/aakara-dev/rjira/releases/download/v0.3.0/rjira-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7cdf49c508e91b1bdc37ae2c11caad2dab1f59ecf40ed1d6edc37c92ec9bb140"
     end
   end
 
