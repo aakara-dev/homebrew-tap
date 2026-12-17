@@ -4,23 +4,23 @@ class Rtask < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aakara-dev/rtask/releases/download/v0.2.0/rtask-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "86b9b93d0255ca34753d613faf9daaf9b0727f3a9056c56bc7e89f5c40f81d76"
+      url "https://github.com/aakara-dev/rtask/releases/download/v0.3.0/rtask-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c54b51156eca320bddb60aeadf807eee998e2dabdae5bd334d8b3806686d326b"
     end
     on_intel do
-      url "https://github.com/aakara-dev/rtask/releases/download/v0.2.0/rtask-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4ed596a7cd8e78bca47a42ce1f46ebc8524beefc551f62c5389612fde47dbceb"
+      url "https://github.com/aakara-dev/rtask/releases/download/v0.3.0/rtask-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ddc1817a176ebaf4ba5c9111a28e68f3c9060333b9f6243dfad84503c41a9c0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aakara-dev/rtask/releases/download/v0.2.0/rtask-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d12391d6b6bea8a31b63155405d80a784e12ce9f0f19ca4fa45392b1ee46fe76"
+      url "https://github.com/aakara-dev/rtask/releases/download/v0.3.0/rtask-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dbc0d85acdb2efdf794a302ce65d5899cc9ed5937bcdbd98ef29b9f47ecfda70"
     end
     on_intel do
-      url "https://github.com/aakara-dev/rtask/releases/download/v0.2.0/rtask-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7b44283bacfd90b043bf0ffacf9187ef490d8b5ad293ed2c4b4c505ccdc02c54"
+      url "https://github.com/aakara-dev/rtask/releases/download/v0.3.0/rtask-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "df484de3bdaf5f0958d8af354c9bdd9a008347f4141ed67c17cfda21af7295fc"
     end
   end
 
